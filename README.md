@@ -1,3 +1,5 @@
-# Getting-ready-to-get-nothing-done
+# Getting ready to get nothing done
 
-index.html is all you need
+and ... 
+
+# **index.html is all you need** 
